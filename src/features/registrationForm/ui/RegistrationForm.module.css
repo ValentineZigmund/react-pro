@@ -1,0 +1,16 @@
+.registrationForm {
+  display: flex;
+  flex-direction: column;
+}
+
+.registrationFormLabel {
+  margin-top: 15px;
+}
+
+.registrationFormBtn {
+  margin-top: 15px;
+}
+
+.registrationFormErr {
+  color: red
+}
