@@ -1,0 +1,12 @@
+.subscriptionForm {
+  display: flex;
+  flex-direction: column;
+}
+
+.subscriptionFormLabel {
+  margin-top: 85px;
+}
+
+.subscriptionFormErr {
+  color: red
+}
