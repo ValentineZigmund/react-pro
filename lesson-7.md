@@ -1,15 +1,16 @@
-# LESSON-6 - ProtectedRoute
-ветка: lesson-6
+# LESSON-7 - ProtectedRoute
+ветка: lesson-7
 
 ## Запуск
 npm run dev
 npm run build & npm run preview
 
 ## Чеклист задач
-1. Компонент ProtectedRoute и useAuth (3 балла) ✅ - компоет создан в features/authRouting
-2. Страница LoginPage (3 балла) ✅ - компоет создан в features/authRouting
-3. Защищенная страница ProfilePage (3 балла) ✅ - компоет создан в features/authRouting
-4. Страница PublicPage + автоматический выход (3 балла) ✅ - компоет создан в features/authRouting
+1. Сборка приложения через esbuild (3 балла) ✅ - компоет создан в features/authRouting
+2. Сборка библиотеки через esbuild (3 балла) ✅ - компоет создан в features/authRouting
+3. Конфигурация production и dev-сборки ✅ - компоет создан в features/authRouting
+4. Использование swc для сборки библиотеки (1.5 балла) ✅ - компоет создан в features/authRouting
+5. Code splitting на основе маршрутов (1.5 балла) ✅ - компоет создан в features/authRouting
 
 ## Не сделано \ вопросы
 Компоненты задания все находятся внутри папки features - не соотвествуют FSD но из текста задания по композии файлов было такое требование; Запросы на сервер не вынесены отдельно, присутсвует смешение слоя логики и представления; Запросы на сервер выполнены ванильным способом, не хватило время причесать и сделать через ртк
